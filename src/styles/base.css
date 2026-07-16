@@ -1,0 +1,78 @@
+html {
+  background: var(--bg);
+  color: var(--fg);
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--step-0);
+  line-height: 1.5;
+  background: var(--bg);
+  overflow-x: hidden;
+  min-height: 100dvh;
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  position: relative;
+  min-height: 100dvh;
+  width: 100%;
+  isolation: isolate;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: var(--tracking);
+  text-transform: uppercase;
+}
+
+.dim {
+  color: var(--fg-dim);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+::selection {
+  background: var(--oxidized);
+  color: var(--bone);
+}
+
+/* Restrained film grain overlay */
+#app::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  background-image: repeating-radial-gradient(
+    circle at 13% 27%,
+    rgba(231, 229, 218, 0.9) 0,
+    rgba(231, 229, 218, 0.9) 0.6px,
+    transparent 1px,
+    transparent 2.4px
+  );
+  animation: grain 4s steps(3) infinite;
+}
+
+@keyframes grain {
+  0% {
+    transform: translate(0, 0);
+  }
+  33% {
+    transform: translate(-1%, 1%);
+  }
+  66% {
+    transform: translate(1%, -1%);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}

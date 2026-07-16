@@ -1,0 +1,55 @@
+@media (max-width: 640px) {
+  .hud--top {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .hud--bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+  }
+
+  .controls {
+    width: 100%;
+  }
+
+  .controls .btn {
+    flex: 1;
+  }
+
+  .hud--title {
+    max-width: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .readout {
+    gap: 1.25rem;
+  }
+
+  .title {
+    line-height: 1.08;
+  }
+}
+
+@media (min-width: 1024px) {
+  .interface {
+    grid-template-rows: auto 1fr auto;
+  }
+
+  .hud--title {
+    max-width: 40rem;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 520px) {
+  .hud--title {
+    align-self: center;
+  }
+
+  .loader {
+    place-items: center;
+    padding-bottom: 0;
+  }
+}

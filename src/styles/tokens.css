@@ -1,0 +1,39 @@
+:root {
+  /* palette */
+  --void: #050605;
+  --graphite: #14171400;
+  --graphite-solid: #191d19;
+  --bone: #e7e5da;
+  --bone-dim: #a7a99f;
+  --oxidized: #3c6f56;
+  --amber: #c8933f;
+  --violet: #4a3f6b;
+  --cyan: #3fd0c8;
+
+  /* semantic */
+  --bg: var(--void);
+  --fg: var(--bone);
+  --fg-dim: var(--bone-dim);
+  --line: rgba(231, 229, 218, 0.14);
+  --line-strong: rgba(231, 229, 218, 0.28);
+  --accent: var(--cyan);
+  --accent-warm: var(--amber);
+
+  /* type */
+  --font-mono: ui-monospace, "SFMono-Regular", "Menlo", "Consolas", monospace;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* scale */
+  --step--1: clamp(0.68rem, 0.64rem + 0.2vw, 0.78rem);
+  --step-0: clamp(0.82rem, 0.78rem + 0.25vw, 0.95rem);
+  --title: clamp(1.35rem, 0.9rem + 3.4vw, 3.4rem);
+
+  --tracking-wide: 0.32em;
+  --tracking: 0.16em;
+
+  --gap: clamp(1rem, 0.6rem + 2vw, 2.5rem);
+  --edge: clamp(1rem, 0.5rem + 3vw, 3rem);
+  --tap: 44px;
+
+  --ease: cubic-bezier(0.65, 0, 0.35, 1);
+}
